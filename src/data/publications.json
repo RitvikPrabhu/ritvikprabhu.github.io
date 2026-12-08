@@ -1,5 +1,48 @@
 [
   {
+  "id": "multihit-sc-2026",
+  "type": "publication",
+  "category": "Papers",
+  "publicationType": "Conference",
+  "title": "Robust Score-Bounded Search for Multi-Hit Carcinogenic Gene Combination Identification",
+  "year": 2026,
+  "venue": "International Conference for High Performance Computing, Networking, Storage and Analysis (SC26)",
+  "status": "Published",
+  "authors": "Zhengyang Bai, Emil Vatai, Ritvik Prabhu, Bernard Moussad, Chen Zhuang, Wu-chun Feng, Mohamed Wahib",
+  "summary": "Combines robust score-bounded pruning, shortest addition chains, and GPU-accelerated matrix multiplication to make higher-order carcinogenic mutation search computationally tractable.",
+  "abstract": "Identifying combinations of somatic mutations associated with cancer presents a weighted set cover problem with exponentially growing search complexity. This work introduces an algorithm that decomposes higher-order mutation combinations using shortest addition chains and expresses sample coverage computation as matrix multiplication. Robust score-bounded pruning eliminates candidates without sacrificing optimality. The approach explores less than one-millionth of the search space visited by prior methods, identifies four-hit combinations in approximately five seconds on a single GPU, and extends practical enumeration-based cancer screening from five-hit to nine-hit combinations.",
+  "areas": ["Scientific HPC"],
+  "methods": [
+    "Robust Score-Bounded Search",
+    "Shortest Addition Chains",
+    "Weighted Set Cover",
+    "GPU-Accelerated Matrix Multiplication",
+    "Search Space Pruning"
+  ],
+  "systems": ["GPUs", "HPC Clusters"],
+  "keywords": [
+    "genomics",
+    "carcinogenesis",
+    "combinatorial search",
+    "score-bounded pruning",
+    "shortest addition chains",
+    "weighted set cover",
+    "matrix multiplication",
+    "GPU acceleration",
+    "scientific computing",
+    "mutation combinations",
+    "high-performance computing"
+  ],
+  "links": {
+    "IEEE Computer Society": "https://www.computer.org/csdl/proceedings-article/sc/2026/478900b136/2lkuAcWKmZO",
+    "SC26 Proceedings": "https://sc26.supercomputing.org/proceedings/papers/paper_pages/pap211.html"
+  },
+  "sortOrder": 0,
+  "shortTitle": "Score-Bounded Mutation Search",
+  "venueShort": "SC26",
+  "abstractReviewed": true
+}
+  {
     "id": "genomic-needles-ipdps-2026",
     "type": "publication",
     "category": "Papers",
