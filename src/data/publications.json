@@ -8,7 +8,7 @@
   "year": 2026,
   "venue": "International Conference for High Performance Computing, Networking, Storage and Analysis (SC26)",
   "status": "Published",
-  "authors": "Zhengyang Bai, Emil Vatai, Ritvik Prabhu, Bernard Moussad, Chen Zhuang, Wu-chun Feng, Mohamed Wahib",
+  "authors": "Z. Bai, E. Vatai, R. Prabhu, B. Moussad, C. Zhuang, W. Feng, M. Wahib",
   "summary": "Combines robust score-bounded pruning, shortest addition chains, and GPU-accelerated matrix multiplication to make higher-order carcinogenic mutation search computationally tractable.",
   "abstract": "Identifying combinations of somatic mutations associated with cancer presents a weighted set cover problem with exponentially growing search complexity. This work introduces an algorithm that decomposes higher-order mutation combinations using shortest addition chains and expresses sample coverage computation as matrix multiplication. Robust score-bounded pruning eliminates candidates without sacrificing optimality. The approach explores less than one-millionth of the search space visited by prior methods, identifies four-hit combinations in approximately five seconds on a single GPU, and extends practical enumeration-based cancer screening from five-hit to nine-hit combinations.",
   "areas": ["Scientific HPC"],
@@ -41,7 +41,7 @@
   "shortTitle": "Score-Bounded Mutation Search",
   "venueShort": "SC26",
   "abstractReviewed": true
-}
+},
   {
     "id": "genomic-needles-ipdps-2026",
     "type": "publication",
